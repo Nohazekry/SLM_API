@@ -1,4 +1,5 @@
 # SLM API
+**Live Demo:** [http://slm-api.runasp.net/](http://slm-api.runasp.net/)
 
 A robust .NET Web API built for scalable backend operations, integrating relational data persistence with **Neon Postgres** and high-performance caching using **Upstash Redis**. The application is fully containerized using Docker for consistent development and deployment environments.
 
