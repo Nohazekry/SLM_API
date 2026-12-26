@@ -1,0 +1,44 @@
+﻿services:
+  app:
+    build: ./StudentPortal.Api
+    environment:
+      ConnectionStrings__Db: "Host=db;Database=portal;Username=portal;Password=${DB_PASSWORD}"
+      Entra__TenantId: ${ENTRA_TENANT_ID}
+      Entra__ClientId: ${ENTRA_CLIENT_ID}
+      Entra__Scope: ${ENTRA_SCOPE:-}
+      Sheets__IntervalMinutes: ${SHEETS_INTERVAL_MINUTES:-60}
+      Minio__Endpoint: minio:9000
+      Minio__AccessKey: ${MINIO_APP_USER}
+      Minio__SecretKey: ${MINIO_APP_PASSWORD}
+      Redis__ConnectionString: "redis:6379,password=${REDIS_PASSWORD}"
+      Bootstrap__AdminAcct: ${ADMIN_ACCT}
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_healthy }
+    networks: [internal]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    environment: { POSTGRES_DB: portal, POSTGRES_USER: portal, POSTGRES_PASSWORD: "${DB_PASSWORD}" }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U portal -d portal"], interval: 10s, timeout: 5s, retries: 5 }
+    networks: [internal]
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD}", "--appendonly", "yes"]
+    environment: { REDIS_PASSWORD: "${REDIS_PASSWORD}" }
+    volumes: [redisdata:/data]
+    healthcheck: { test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" ping | grep -q PONG"], interval: 10s, timeout: 5s, retries: 5 }
+    networks: [internal]
+    restart: unless-stopped
+
+volumes: { pgdata: {}, miniodata: {}, redisdata: {} }
+networks: { internal: {} }
