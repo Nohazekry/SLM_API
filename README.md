@@ -102,3 +102,8 @@ Sensitive credentials and connection strings are excluded from version control v
    > `.NET Web API integrated with Neon Postgres and Upstash Redis, containerized with Docker.`
 
 ```
+## SLM
+- **SLM** — *(خلي هنا وصفه وروابطه القديمة زي ما هي)*
+
+## Arabi Smart Campus
+- **Arabi Smart Campus** — [Live Demo](https://arabi-smart-campus-kdcjdri2x-isabellethekri-7123.vercel.app)
