@@ -106,4 +106,7 @@ Sensitive credentials and connection strings are excluded from version control v
 - **SLM** — *(خلي هنا وصفه وروابطه القديمة زي ما هي)*
 
 ## Arabi Smart Campus
-- **Arabi Smart Campus** — [Live Demo](https://arabi-smart-campus-kdcjdri2x-isabellethekri-7123.vercel.app)
+منصة تعليمية/جامعية ذكية (أضفي سطر واحد يوضح فكرتها الفعلية).
+- **Tech Stack:** React / Next.js / Tailwind *(عدّليها حسب اللي استخدمتيه)*
+- **Demo:** [Live Demo](https://arabi-smart-campus-kdcjdri2x-isabellethekri-7123.vercel.app) *(Hosted on Vercel — repository not public)*
+- 
