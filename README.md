@@ -94,18 +94,25 @@ Sensitive credentials and connection strings are excluded from version control v
 
 ```
 
----
-
-**ملحوظة سريعة عشان شكل البورتفوليو يكمل:**
-1. متنساش تمسحي ملف **`.env`** من GitHub لو فيه أي باسوردات حقيقية لـ Neon أو Upstash.
-2. تقدري كمان تكتبي الوصف القصير ده في خانة **About** (أيقونة الترس فوق على اليمين في صفحة الـ Repo):
-   > `.NET Web API integrated with Neon Postgres and Upstash Redis, containerized with Docker.`
+> `.NET Web API integrated with Neon Postgres and Upstash Redis, containerized with Docker.`
 
 ```
 ## SLM
-- **SLM** — 
+- **SLM** —
+- ## AcademiaPro Educational ERP
+A comprehensive educational ERP (Enterprise Resource Planning) system designed to streamline institutional operations, manage student and faculty records, and centralize academic and administrative workflows.
+
+- **Key Features:** Integrated administrative modules, responsive modern dashboard UI, and structured management of academic data.
+- **Tech Stack:** React / Next.js / Tailwind CSS 
+- **Live Demo:** [View Live App](https://academiapro-educational-erp-2wciirh6c-isabellethekri-7123.vercel.app/) *(Hosted on Vercel)*
 ## Arabi Smart Campus
-منصة تعليمية/جامعية ذكية (أضفي سطر واحد يوضح فكرتها الفعلية).
+منصة تعليمية/جامعية ذكية.
 - **Tech Stack:** React / Next.js / Tailwind *
 - **Demo:** [Live Demo](https://arabi-smart-campus-kdcjdri2x-isabellethekri-7123.vercel.app) *(Hosted on Vercel — repository not public)*
+- ## Arabi Private Schools
+A modern web platform designed for Arabi Private Schools to showcase school programs, streamline communication with parents and students, and deliver an intuitive Arabic-first experience.
+
+- **Key Features:** Responsive modern UI, clear academic information layout, and easy navigation tailored for students and parents.
+- **Tech Stack:** React / Next.js / Tailwind CSS 
+- **Live Demo:** [View Live App](https://arabi-private-schools-pl3gogpl1-isabellethekri-7123.vercel.app) *(Hosted on Vercel)*
 - 
